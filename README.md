@@ -3,7 +3,7 @@
 ```Groovy
 dependencies {
   ....
-  implementation 'com.github.Tan-yi-xiong:flutter_matter_android_prefixed:1.0.6'
+  implementation 'com.github.Tan-yi-xiong:flutter_matter_android_prefixed:1.0.7'
 }
 ```
 
@@ -20,7 +20,9 @@ dependencies {
 - Matter SDK: connectedhomeip `1.6.1`
 - Source commit: `da8f6a0bffb72ddcb6a0817df710270f1f59bc2c`
 - Android ABIs: `arm64-v8a`, `armeabi-v7a`
+- 16 KB page size: validated for `arm64-v8a` consumer release APKs
 - Build toolchain: Android SDK 34, NDK `28.2.13676358`, JDK 17
+- Android `suppressResponse` patch: `010-suppress-response-android.patch`
 
 Build the official Android artifacts with `scripts/build/build_examples.py` from a clean
 connectedhomeip checkout at the source commit, using the `android-arm64-chip-tool` and
